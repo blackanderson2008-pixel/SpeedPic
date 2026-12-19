@@ -341,4 +341,12 @@
     <string name="cleaner_confirm_move_bin">Move %1$d selected items (%2$s) to the Recycle Bin?</string>
     <string name="cleaner_confirm_delete">Permanently delete %1$d selected items (%2$s)?</string>
     <string name="cleaner_freed_toast">Cleaned %1$d items (%2$s)</string>
+    <!-- SpeedPic About -->
+    <string name="speedpic_about_version">Version %1$s (%2$d)</string>
+    <string name="speedpic_about_privacy_title">100% Offline &amp; Privacy First</string>
+    <string name="speedpic_about_privacy_desc">SpeedPic requires no internet permission, contains zero ads, and never uploads your photos or personal data.</string>
+    <string name="speedpic_about_license_title">Open Source License</string>
+    <string name="speedpic_about_license_desc">SpeedPic is licensed under GNU GPL v3.0, derived from open-source Fossify Gallery and third-party open-source libraries.</string>
+    <string name="speedpic_view_third_party_licenses">View open-source libraries</string>
+    <string name="speedpic_third_party_licenses_detail">Open-source components used in SpeedPic:\n\n• Fossify Gallery &amp; Commons (GNU GPL v3.0)\n• AndroidX &amp; Media3 ExoPlayer (Apache 2.0)\n• Glide &amp; Picasso (BSD / Apache 2.0)\n• Android Image Cropper (Apache 2.0)\n• Subsampling Scale Image View (Apache 2.0)\n• Android GIF / WebP / APNG / AVIF / JXL Decoders (MIT / Apache 2.0 / BSD)\n• AndroidSVG (Apache 2.0)</string>
 </resources>

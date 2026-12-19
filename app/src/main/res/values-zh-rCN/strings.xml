@@ -305,4 +305,12 @@
     <string name="cleaner_confirm_move_bin">确定要将所选的 %1$d 个项目（共 %2$s）移至回收站吗？</string>
     <string name="cleaner_confirm_delete">确定要永久删除所选的 %1$d 个项目（共 %2$s）吗？此操作无法撤销。</string>
     <string name="cleaner_freed_toast">已清理 %1$d 个项目，释放 %2$s</string>
+    <!-- 闪图浏览 关于页 -->
+    <string name="speedpic_about_version">版本 %1$s (%2$d)</string>
+    <string name="speedpic_about_privacy_title">100% 纯离线 · 隐私优先</string>
+    <string name="speedpic_about_privacy_desc">闪图浏览（SpeedPic）不申请任何网络权限、无广告、无追踪，所有照片整理与比对均在本地完成。</string>
+    <string name="speedpic_about_license_title">开源许可声明</string>
+    <string name="speedpic_about_license_desc">本软件依据 GNU GPL v3.0 开源协议发布，基于开源项目 Fossify Gallery 衍生修改，并使用了多项第三方开源库。</string>
+    <string name="speedpic_view_third_party_licenses">查看第三方开源许可</string>
+    <string name="speedpic_third_party_licenses_detail">闪图浏览使用的开源组件：\n\n• Fossify Gallery &amp; Commons（GNU GPL v3.0）\n• AndroidX &amp; Media3 ExoPlayer（Apache 2.0）\n• Glide &amp; Picasso（BSD / Apache 2.0）\n• Android Image Cropper（Apache 2.0）\n• Subsampling Scale Image View（Apache 2.0）\n• GIF / WebP / APNG / AVIF / JXL 解码器（MIT / Apache 2.0 / BSD）\n• AndroidSVG（Apache 2.0）</string>
 </resources>

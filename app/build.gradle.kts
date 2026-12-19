@@ -1,7 +1,16 @@
+import com.android.build.api.instrumentation.AsmClassVisitorFactory
+import com.android.build.api.instrumentation.ClassContext
+import com.android.build.api.instrumentation.ClassData
+import com.android.build.api.instrumentation.FramesComputationMode
+import com.android.build.api.instrumentation.InstrumentationParameters
+import com.android.build.api.instrumentation.InstrumentationScope
 import com.android.build.api.variant.FilterConfiguration
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 import org.jetbrains.kotlin.konan.properties.Properties
+import org.objectweb.asm.ClassVisitor
+import org.objectweb.asm.MethodVisitor
+import org.objectweb.asm.Opcodes
 import java.io.FileInputStream
 
 plugins {
@@ -144,6 +153,61 @@ android {
         language {
             enableSplit = false
         }
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        variant.instrumentation.transformClassesWith(
+            DisableFossifyForkWarningsVisitorFactory::class.java,
+            InstrumentationScope.ALL
+        ) {}
+        variant.instrumentation.setAsmFramesComputationMode(
+            FramesComputationMode.COMPUTE_FRAMES_FOR_INSTRUMENTED_METHODS
+        )
+    }
+}
+
+abstract class DisableFossifyForkWarningsVisitorFactory :
+    AsmClassVisitorFactory<InstrumentationParameters.None> {
+
+    override fun createClassVisitor(
+        classContext: ClassContext,
+        nextClassVisitor: ClassVisitor
+    ): ClassVisitor {
+        val targetClass = classContext.currentClassData.className
+        return object : ClassVisitor(Opcodes.ASM9, nextClassVisitor) {
+            override fun visitMethod(
+                access: Int,
+                name: String?,
+                descriptor: String?,
+                signature: String?,
+                exceptions: Array<out String>?
+            ): MethodVisitor {
+                val mv = super.visitMethod(access, name, descriptor, signature, exceptions)
+                val shouldNoOp = (targetClass == "org.fossify.commons.extensions.ActivityKt" && name == "showModdedAppWarning") ||
+                    (targetClass == "org.fossify.commons.compose.extensions.ActivityExtensionsKt" && name == "fakeVersionCheck") ||
+                    (targetClass == "org.fossify.commons.extensions.SupportPromptKt" && name == "showAutomaticSupportPromptIfEligible")
+
+                if (shouldNoOp) {
+                    return object : MethodVisitor(Opcodes.ASM9) {
+                        override fun visitCode() {
+                            mv.visitCode()
+                            mv.visitInsn(Opcodes.RETURN)
+                            mv.visitMaxs(0, 0)
+                            mv.visitEnd()
+                        }
+                    }
+                }
+                return mv
+            }
+        }
+    }
+
+    override fun isInstrumentable(classData: ClassData): Boolean {
+        return classData.className == "org.fossify.commons.extensions.ActivityKt" ||
+            classData.className == "org.fossify.commons.compose.extensions.ActivityExtensionsKt" ||
+            classData.className == "org.fossify.commons.extensions.SupportPromptKt"
     }
 }
 
