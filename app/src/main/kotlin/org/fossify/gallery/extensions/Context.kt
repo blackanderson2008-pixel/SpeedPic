@@ -106,6 +106,7 @@ import org.fossify.gallery.helpers.TYPE_VIDEOS
 import org.fossify.gallery.interfaces.DateTakensDao
 import org.fossify.gallery.interfaces.DirectoryDao
 import org.fossify.gallery.interfaces.FavoritesDao
+import org.fossify.gallery.interfaces.MediaHashDao
 import org.fossify.gallery.interfaces.MediumDao
 import org.fossify.gallery.interfaces.WidgetsDao
 import org.fossify.gallery.models.AlbumCover
@@ -144,6 +145,9 @@ val Context.favoritesDB: FavoritesDao
 
 val Context.dateTakensDB: DateTakensDao
     get() = GalleryDatabase.getInstance(applicationContext).DateTakensDao()
+
+val Context.mediaHashDB: MediaHashDao
+    get() = GalleryDatabase.getInstance(applicationContext).MediaHashDao()
 
 val Context.recycleBin: File get() = filesDir
 

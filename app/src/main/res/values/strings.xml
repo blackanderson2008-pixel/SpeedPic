@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_launcher_name">Gallery</string>
+    <string name="app_launcher_name">SpeedPic</string>
     <string name="edit">Edit</string>
     <string name="open_camera">Open camera</string>
     <string name="hidden">(hidden)</string>
@@ -303,4 +303,42 @@
         Haven't found some strings? There's more at
         https://github.com/FossifyOrg/Commons/tree/master/commons/src/main/res
     -->
+    <!-- Storage Cleaner -->
+    <string name="storage_cleaner">Storage cleaner</string>
+    <string name="cleaner_rescan">Rescan</string>
+    <string name="cleaner_select_recommended">Select recommended</string>
+    <string name="cleaner_deselect_all">Deselect all</string>
+    <string name="cleaner_tab_exact">Duplicates</string>
+    <string name="cleaner_tab_similar">Similar</string>
+    <string name="cleaner_tab_large">Large files</string>
+    <string name="cleaner_best_keep">Best</string>
+    <string name="cleaner_preview">Preview</string>
+    <string name="cleaner_group_exact_title">%1$d exact duplicates · Save %2$s</string>
+    <string name="cleaner_group_similar_title">%1$d similar photos · Save %2$s</string>
+    <string name="cleaner_group_select">Select</string>
+    <string name="cleaner_group_deselect">Clear</string>
+    <string name="cleaner_summary_groups">%1$d groups · Can free %2$s</string>
+    <string name="cleaner_summary_large">%1$d large files · Total %2$s</string>
+    <string name="cleaner_similarity_chip">Similarity: %1$s ▾</string>
+    <string name="cleaner_large_chip">Min: %1$s ▾</string>
+    <string name="cleaner_similarity_strict">Strict (nearly identical)</string>
+    <string name="cleaner_similarity_normal">Normal (recommended)</string>
+    <string name="cleaner_similarity_loose">Loose (burst &amp; wide match)</string>
+    <string name="cleaner_similarity_strict_short">Strict</string>
+    <string name="cleaner_similarity_normal_short">Normal</string>
+    <string name="cleaner_similarity_loose_short">Loose</string>
+    <string name="cleaner_scanning_loading">Loading media library…</string>
+    <string name="cleaner_scanning_exact">Checking exact duplicates (%1$d / %2$d)…</string>
+    <string name="cleaner_scanning_similar">Analyzing similar photos (%1$d / %2$d)…</string>
+    <string name="cleaner_scanning_finalizing">Grouping results…</string>
+    <string name="cleaner_scan_cancelled">Scan cancelled. Tap Rescan to start again.</string>
+    <string name="cleaner_no_exact_duplicates">No exact duplicate files found.</string>
+    <string name="cleaner_no_similar_photos">No similar photos found.</string>
+    <string name="cleaner_no_large_files">No files larger than %1$s found.</string>
+    <string name="cleaner_selected_count">%1$d selected</string>
+    <string name="cleaner_reclaimable_size">Free %1$s</string>
+    <string name="cleaner_move_to_recycle_bin">Move to Bin</string>
+    <string name="cleaner_confirm_move_bin">Move %1$d selected items (%2$s) to the Recycle Bin?</string>
+    <string name="cleaner_confirm_delete">Permanently delete %1$d selected items (%2$s)?</string>
+    <string name="cleaner_freed_toast">Cleaned %1$d items (%2$s)</string>
 </resources>

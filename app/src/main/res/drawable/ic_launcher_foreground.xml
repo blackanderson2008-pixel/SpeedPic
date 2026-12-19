@@ -1,3 +1,69 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="512" android:viewportHeight="512">
-    <path android:fillColor="#ffffff" android:pathData="M152.29 298.99l42.33-56.35q1.59-2.12 3.84-3.17 2.25-1.06 4.63-1.06t4.63 1.06q2.25 1.06 3.84 3.17l35.98 47.89q1.59 2.12 3.7 3.17 2.12 1.06 4.76 1.06 6.61 0 9.52-5.95 2.91-5.95-1.06-11.24l-26.99-35.72 31.22-41.54q1.59-2.12 3.84-3.17 2.25-1.06 4.63-1.06t4.63 1.06q2.25 1.06 3.84 3.17l74.08 98.68q3.97 5.29 1.06 11.11-2.91 5.82-9.52 5.82H160.76q-6.61 0-9.52-5.82-2.91-5.82 1.06-11.11z" android:strokeWidth="0.264568"/>
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back stacked photo card (subtle tilt, classic QuickPic album feel) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-9.5"
+        android:translateX="-1.4"
+        android:translateY="-1.4">
+        <path
+            android:fillColor="#260A2540"
+            android:pathData="M38,36.5 L71,36.5 A5,5 0 0,1 76,41.5 L76,70.5 A5,5 0 0,1 71,75.5 L38,75.5 A5,5 0 0,1 33,70.5 L33,41.5 A5,5 0 0,1 38,36.5 Z" />
+        <path
+            android:fillColor="#B8E3F2FD"
+            android:pathData="M37.5,35 L70.5,35 A5,5 0 0,1 75.5,40 L75.5,69 A5,5 0 0,1 70.5,74 L37.5,74 A5,5 0 0,1 32.5,69 L32.5,40 A5,5 0 0,1 37.5,35 Z" />
+    </group>
+
+    <!-- Soft Material shadow under front photo card -->
+    <path
+        android:fillColor="#36092547"
+        android:pathData="M39,38.5 L73,38.5 A5,5 0 0,1 78,43.5 L78,73.5 A5,5 0 0,1 73,78.5 L39,78.5 A5,5 0 0,1 34,73.5 L34,43.5 A5,5 0 0,1 39,38.5 Z" />
+
+    <!-- Front solid crisp white photo card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,36.5 L72,36.5 A5,5 0 0,1 77,41.5 L77,71.5 A5,5 0 0,1 72,76.5 L38,76.5 A5,5 0 0,1 33,71.5 L33,41.5 A5,5 0 0,1 38,36.5 Z" />
+
+    <!-- Inner vibrant QuickPic blue photo sky window (clipped cleanly to rounded rect) -->
+    <group>
+        <clip-path
+            android:pathData="M39.2,40.5 L70.8,40.5 A2.2,2.2 0 0,1 73,42.7 L73,66.3 A2.2,2.2 0 0,1 70.8,68.5 L39.2,68.5 A2.2,2.2 0 0,1 37,66.3 L37,42.7 A2.2,2.2 0 0,1 39.2,40.5 Z" />
+
+        <path android:pathData="M37,40.5 h36 v28 h-36 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="37"
+                    android:startY="40.5"
+                    android:endX="73"
+                    android:endY="68.5"
+                    android:type="linear">
+                    <item android:color="#29B6F6" android:offset="0.0" />
+                    <item android:color="#1976D2" android:offset="0.6" />
+                    <item android:color="#0D47A1" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Sun in upper-left of photo window -->
+        <path
+            android:fillColor="#FFFDE7"
+            android:pathData="M45.2,44.8 A3.2,3.2 0 1,0 45.2,51.2 A3.2,3.2 0 1,0 45.2,44.8 Z" />
+
+        <!-- Back mountain (right, taller, luminous ice-blue-white) -->
+        <path
+            android:fillColor="#DCEEFF"
+            android:pathData="M50,68.5 L60.2,52.8 Q61.5,50.8 62.8,52.8 L73,66.8 L73,68.5 Z" />
+
+        <!-- Front mountain (left-center, crisp pure white) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M37,68.5 L37,66.4 L46.6,55.5 Q48.0,53.9 49.4,55.5 L61.0,68.5 Z" />
+    </group>
 </vector>

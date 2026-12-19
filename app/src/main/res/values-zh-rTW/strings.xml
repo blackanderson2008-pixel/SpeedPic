@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_launcher_name">圖庫</string>
+    <string name="app_launcher_name">閃圖瀏覽</string>
     <string name="edit">編輯</string>
     <string name="open_camera">開啟相機</string>
     <string name="hidden">（已隱藏）</string>
@@ -263,4 +263,42 @@
     <string name="on_video_tap">輕觸影片時</string>
     <string name="open_in_app_player">開啟內建播放器</string>
     <string name="open_system_default_player">開啟預設播放器應用程式</string>
+    <!-- 空間整理助手 -->
+    <string name="storage_cleaner">空間整理助手</string>
+    <string name="cleaner_rescan">重新掃描</string>
+    <string name="cleaner_select_recommended">全選建議清理</string>
+    <string name="cleaner_deselect_all">取消全選</string>
+    <string name="cleaner_tab_exact">完全重複</string>
+    <string name="cleaner_tab_similar">相似照片</string>
+    <string name="cleaner_tab_large">大檔案</string>
+    <string name="cleaner_best_keep">建議保留</string>
+    <string name="cleaner_preview">預覽原圖</string>
+    <string name="cleaner_group_exact_title">%1$d 個完全重複・可省 %2$s</string>
+    <string name="cleaner_group_similar_title">%1$d 張相似照片・可省 %2$s</string>
+    <string name="cleaner_group_select">選取</string>
+    <string name="cleaner_group_deselect">取消</string>
+    <string name="cleaner_summary_groups">共 %1$d 組・建議可釋放 %2$s</string>
+    <string name="cleaner_summary_large">共 %1$d 個大檔案・合計 %2$s</string>
+    <string name="cleaner_similarity_chip">相似度：%1$s ▾</string>
+    <string name="cleaner_large_chip">門檻：%1$s ▾</string>
+    <string name="cleaner_similarity_strict">嚴格（幾乎一致）</string>
+    <string name="cleaner_similarity_normal">標準（推薦）</string>
+    <string name="cleaner_similarity_loose">寬鬆（連拍／微調）</string>
+    <string name="cleaner_similarity_strict_short">嚴格</string>
+    <string name="cleaner_similarity_normal_short">標準</string>
+    <string name="cleaner_similarity_loose_short">寬鬆</string>
+    <string name="cleaner_scanning_loading">正在讀取相簿檔案…</string>
+    <string name="cleaner_scanning_exact">正在比對完全重複檔案（%1$d / %2$d）…</string>
+    <string name="cleaner_scanning_similar">正在分析相似照片（%1$d / %2$d）…</string>
+    <string name="cleaner_scanning_finalizing">正在整理分組結果…</string>
+    <string name="cleaner_scan_cancelled">已取消掃描，可點擊右上角重新掃描。</string>
+    <string name="cleaner_no_exact_duplicates">太棒了！目前沒有找到完全重複的檔案。</string>
+    <string name="cleaner_no_similar_photos">沒有找到相似照片，可嘗試調為「寬鬆」相似度。</string>
+    <string name="cleaner_no_large_files">沒有找到超過 %1$s 的檔案。</string>
+    <string name="cleaner_selected_count">已選取 %1$d 個項目</string>
+    <string name="cleaner_reclaimable_size">可釋放 %1$s</string>
+    <string name="cleaner_move_to_recycle_bin">移至回收桶</string>
+    <string name="cleaner_confirm_move_bin">確定要將所選的 %1$d 個項目（共 %2$s）移至回收桶嗎？</string>
+    <string name="cleaner_confirm_delete">確定要永久刪除所選的 %1$d 個項目（共 %2$s）嗎？此動作無法復原。</string>
+    <string name="cleaner_freed_toast">已清理 %1$d 個項目，釋放 %2$s</string>
 </resources>
