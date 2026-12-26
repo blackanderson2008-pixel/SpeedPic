@@ -174,10 +174,10 @@
     <plurals name="restore_confirmation">
         <item quantity="other">您確定要還原 %d 個檔案嗎？</item>
     </plurals>
-    <string name="full_storage_permission_required">Fossify 圖庫需要完整存取權限才能顯示您所有的相片與影片。請前往「設定」→「權限」→「相片和影片」→「全部允許」。</string>
+    <string name="full_storage_permission_required">閃圖瀏覽需要完整存取權限才能顯示您所有的相片與影片。請前往「設定」→「權限」→「相片和影片」→「全部允許」。</string>
     <string name="portraits">直向</string>
-    <string name="exclude_folder_description">僅在 Fossify 圖庫中排除選定的資料夾及其所有子資料夾。稍後可在「設定」中管理排除的資料夾。</string>
-    <string name="excluded_activity_placeholder">排除資料夾只會在 Fossify 圖庫中隱藏該資料夾及其子資料夾，其他應用程式仍會正常顯示。\n\n如要同時在其他應用程式中隱藏，請使用「隱藏」功能。</string>
+    <string name="exclude_folder_description">僅在 閃圖瀏覽中排除選定的資料夾及其所有子資料夾。稍後可在「設定」中管理排除的資料夾。</string>
+    <string name="excluded_activity_placeholder">排除資料夾只會在 閃圖瀏覽中隱藏該資料夾及其子資料夾，其他應用程式仍會正常顯示。\n\n如要同時在其他應用程式中隱藏，請使用「隱藏」功能。</string>
     <string name="hidden_all_files">請務必授予此應用程式「所有檔案存取權」以檢視隱藏的檔案。</string>
     <string name="cant_unhide_folder">如果資料夾或其上層資料夾的名稱開頭為「.」，該資料夾將會被隱藏且無法直接取消隱藏。您需要重新命名資料夾以移除前方的「.」。</string>
     <string name="no_media_add_included">未發現媒體檔案。您可以手動加入包含媒體檔案的資料夾來解決。</string>
@@ -245,10 +245,10 @@
     <string name="file_is_malformed_or_corrupted">檔案格式錯誤或損毀。</string>
     <string name="media_exceeds_device_capabilities">媒體超出裝置的播放能力。</string>
     <string name="unsupported_format">不支援的格式。</string>
-    <string name="faq_1_title">如何將 Fossify 圖庫設為裝置的預設圖庫？</string>
-    <string name="faq_1_text">請先在裝置「設定」的「應用程式」中找到目前的預設相簿或圖庫，點選「預設開啟」，再選擇「清除預設值」。下次開啟圖片或影片時，系統便會顯示應用程式選擇器，屆時即可選擇 Fossify 圖庫並設為預設應用程式。</string>
+    <string name="faq_1_title">如何將 閃圖瀏覽設為裝置的預設圖庫？</string>
+    <string name="faq_1_text">請先在裝置「設定」的「應用程式」中找到目前的預設相簿或圖庫，點選「預設開啟」，再選擇「清除預設值」。下次開啟圖片或影片時，系統便會顯示應用程式選擇器，屆時即可選擇 閃圖瀏覽並設為預設應用程式。</string>
     <string name="faq_4_text">輕觸兩下螢幕兩側，或點選進度條旁的目前播放時間／影片時長文字即可。若您在應用程式設定中啟用了「在獨立畫面播放影片並支援橫向手勢」，亦可使用橫向手勢快轉。</string>
-    <string name="faq_5_text">「排除」只會在 Fossify 圖庫中隱藏該資料夾；「隱藏」則是系統層級的操作，亦會在其他相簿應用程式中隱藏該資料夾。其原理是在指定資料夾內建立名為「.nomedia」的空白檔案，您亦可以隨時使用任何檔案管理器將其刪除。請注意，部分裝置不允許隱藏相機、螢幕截圖及下載等資料夾。</string>
+    <string name="faq_5_text">「排除」只會在 閃圖瀏覽中隱藏該資料夾；「隱藏」則是系統層級的操作，亦會在其他相簿應用程式中隱藏該資料夾。其原理是在指定資料夾內建立名為「.nomedia」的空白檔案，您亦可以隨時使用任何檔案管理器將其刪除。請注意，部分裝置不允許隱藏相機、螢幕截圖及下載等資料夾。</string>
     <string name="faq_16_title">檔案／資料夾隱藏怎麼了？為什麼我看不到隱藏的項目了？</string>
     <string name="faq_16_text">自 Android 11 起，受系統限制影響，無法再直接隱藏或取消隱藏檔案及資料夾，亦無法在圖庫應用程式中查看隱藏項目。您需要使用檔案管理器來進行上述操作。</string>
     <string name="faq_16_text_extra">或者，您亦可以透過裝置設定授予此圖庫「所有檔案存取權」，即可顯示隱藏項目並令檔案操作更加穩定。</string>
@@ -306,7 +306,7 @@
     <string name="speedpic_about_privacy_title">100% 純離線・私隱優先</string>
     <string name="speedpic_about_privacy_desc">閃圖瀏覽（SpeedPic）不申請任何網絡權限、無廣告、無追蹤，所有相片整理與比對皆於本機完成。</string>
     <string name="speedpic_about_license_title">開源授權宣告</string>
-    <string name="speedpic_about_license_desc">本軟件依 GNU GPL v3.0 開源授權發佈，係基於開源專案 Fossify Gallery 衍生修改，並採用多項第三方開源函式庫。</string>
+    <string name="speedpic_about_license_desc">本軟件依 GNU GPL v3.0 開源授權發佈，採用多項第三方開源函式庫打造。</string>
     <string name="speedpic_view_third_party_licenses">查看第三方開源授權</string>
-    <string name="speedpic_third_party_licenses_detail">閃圖瀏覽使用之開源元件：\n\n• Fossify Gallery &amp; Commons（GNU GPL v3.0）\n• AndroidX &amp; Media3 ExoPlayer（Apache 2.0）\n• Glide &amp; Picasso（BSD / Apache 2.0）\n• Android Image Cropper（Apache 2.0）\n• Subsampling Scale Image View（Apache 2.0）\n• GIF / WebP / APNG / AVIF / JXL 解碼器（MIT / Apache 2.0 / BSD）\n• AndroidSVG（Apache 2.0）</string>
+    <string name="speedpic_third_party_licenses_detail">閃圖瀏覽使用之開源元件：\n\n• 開源相簿核心元件（GNU GPL v3.0）\n• AndroidX &amp; Media3 ExoPlayer（Apache 2.0）\n• Glide &amp; Picasso（BSD / Apache 2.0）\n• Android Image Cropper（Apache 2.0）\n• Subsampling Scale Image View（Apache 2.0）\n• GIF / WebP / APNG / AVIF / JXL 解碼器（MIT / Apache 2.0 / BSD）\n• AndroidSVG（Apache 2.0）</string>
 </resources>

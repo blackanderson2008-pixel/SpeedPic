@@ -845,7 +845,7 @@ class SettingsActivity : SimpleActivity() {
     }
 
     private fun getExportFavoritesFilename(): String {
-        val appName = baseConfig.appId.removeSuffix(".debug").removePrefix("org.fossify.")
+        val appName = baseConfig.appId.removeSuffix(".debug").substringAfterLast(".")
         return "$appName-favorites_${getCurrentFormattedDateTime()}"
     }
 

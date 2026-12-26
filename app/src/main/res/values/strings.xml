@@ -38,7 +38,7 @@
         <item quantity="one">Are you sure you want to restore %d file?</item>
         <item quantity="other">Are you sure you want to restore %d files?</item>
     </plurals>
-    <string name="full_storage_permission_required">Fossify Gallery needs full access to display all your photos and videos. Go to Settings > Permissions > Photos and videos > Allow all.</string>
+    <string name="full_storage_permission_required">SpeedPic needs full access to display all your photos and videos. Go to Settings > Permissions > Photos and videos > Allow all.</string>
 
     <!-- Filter -->
     <string name="filter_media">Filter media</string>
@@ -53,9 +53,9 @@
 
     <!-- Hide / Exclude -->
     <string name="hide_folder_description">This function hides the folder by adding a \'.nomedia\' file into it, it will hide all subfolders too. You can see them by toggling the \'Show hidden items\' option in Settings. Continue?</string>
-    <string name="exclude_folder_description">This will exclude the selection together with its subfolders from Fossify Gallery only. You can manage excluded folders in Settings.</string>
+    <string name="exclude_folder_description">This will exclude the selection together with its subfolders from SpeedPic only. You can manage excluded folders in Settings.</string>
     <string name="exclude_folder_parent">Exclude a parent instead?</string>
-    <string name="excluded_activity_placeholder">Excluding folders will make them together with their subfolders hidden just in Fossify Gallery, they will still be visible in other applications.\n\nIf you want to hide them from other apps too, use the Hide function.</string>
+    <string name="excluded_activity_placeholder">Excluding folders will make them together with their subfolders hidden just in SpeedPic, they will still be visible in other applications.\n\nIf you want to hide them from other apps too, use the Hide function.</string>
     <string name="hidden_folders">Hidden folders</string>
     <string name="manage_hidden_folders">Manage hidden folders</string>
     <string name="hidden_folders_placeholder">Seems like you don\'t have any folders hidden with a \".nomedia\" file.</string>
@@ -262,9 +262,9 @@
     <string name="video_no_sound">This video has no audio</string>
 
     <!-- FAQ -->
-    <string name="faq_1_title">How can I make Fossify Gallery the default device gallery?</string>
+    <string name="faq_1_title">How can I make SpeedPic the default device gallery?</string>
     <string name="faq_1_text">First you have to find the currently default gallery in the Apps section of your device settings, look for a button that says something like \"Open by default\", click on it, then select \"Clear defaults\".
-        The next time you will try opening an image or video you should see an app picker, where you can select Fossify Gallery and make it the default app.</string>
+        The next time you will try opening an image or video you should see an app picker, where you can select SpeedPic and make it the default app.</string>
     <string name="faq_2_title">I locked the app with a password, but I forgot it. What can I do?</string>
     <string name="faq_2_text">You can solve it in 2 ways. You can either reinstall the app, or find the app in your device settings and select \"Clear data\". It will reset all your settings, it will not remove any media files.</string>
     <string name="faq_3_title">How can I make an album always appear at the top?</string>
@@ -272,7 +272,7 @@
     <string name="faq_4_title">How can I fast forward videos?</string>
     <string name="faq_4_text">You can do it by double tapping the side of the screen, or tapping the current or max duration texts near the seekbar. If you enable opening videos on a separate screen in the app settings, you can use horizontal gestures too.</string>
     <string name="faq_5_title">What is the difference between hiding and excluding a folder?</string>
-    <string name="faq_5_text">Exclude prevents displaying the folder only in Fossify Gallery, while Hide works system-wise and it hides the folder from other galleries too. It works by creating an empty \".nomedia\" file in the given folder, which you can then remove with any file manager too. Note that some devices do not allow hiding folders like Camera, Screenshots and Downloads.</string>
+    <string name="faq_5_text">Exclude prevents displaying the folder only in SpeedPic, while Hide works system-wise and it hides the folder from other galleries too. It works by creating an empty \".nomedia\" file in the given folder, which you can then remove with any file manager too. Note that some devices do not allow hiding folders like Camera, Screenshots and Downloads.</string>
     <string name="faq_6_title">Why do folders with music cover art or stickers show up?</string>
     <string name="faq_6_text">It can happen that you will see some unusual albums show up. You can easily exclude them by long pressing them and selecting Exclude. In the next dialog you can then select the parent folder, chances are it will prevent the other related albums showing up too.</string>
     <string name="faq_7_title">A folder with images isn\'t showing up, or it doesn\'t show all items.  What can I do?</string>
@@ -299,11 +299,7 @@
     <string name="faq_17_text">That stopped working due to the system changes that came with Android 11 too, the app cannot browse real folders anymore, it relies on the so called MediaStore at fetching data.</string>
     <string name="faq_18_title">Why do I see ads during video playback?</string>
     <string name="faq_18_text">Our apps have no ads whatsoever. If you see them during video playback, you must be using some other apps video player. Try finding your default video player in the device settings, then do a \"Clear defaults\" on it. The next time you invoke some video intent you will see an app picker prompt, where you can select what app you want to use.</string>
-    <!--
-        Haven't found some strings? There's more at
-        https://github.com/FossifyOrg/Commons/tree/master/commons/src/main/res
-    -->
-    <!-- Storage Cleaner -->
+<!-- Storage Cleaner -->
     <string name="storage_cleaner">Storage cleaner</string>
     <string name="cleaner_rescan">Rescan</string>
     <string name="cleaner_select_recommended">Select recommended</string>
@@ -346,7 +342,7 @@
     <string name="speedpic_about_privacy_title">100% Offline &amp; Privacy First</string>
     <string name="speedpic_about_privacy_desc">SpeedPic requires no internet permission, contains zero ads, and never uploads your photos or personal data.</string>
     <string name="speedpic_about_license_title">Open Source License</string>
-    <string name="speedpic_about_license_desc">SpeedPic is licensed under GNU GPL v3.0, derived from open-source Fossify Gallery and third-party open-source libraries.</string>
+    <string name="speedpic_about_license_desc">SpeedPic is licensed under GNU GPL v3.0, built with third-party open-source libraries.</string>
     <string name="speedpic_view_third_party_licenses">View open-source libraries</string>
-    <string name="speedpic_third_party_licenses_detail">Open-source components used in SpeedPic:\n\n• Fossify Gallery &amp; Commons (GNU GPL v3.0)\n• AndroidX &amp; Media3 ExoPlayer (Apache 2.0)\n• Glide &amp; Picasso (BSD / Apache 2.0)\n• Android Image Cropper (Apache 2.0)\n• Subsampling Scale Image View (Apache 2.0)\n• Android GIF / WebP / APNG / AVIF / JXL Decoders (MIT / Apache 2.0 / BSD)\n• AndroidSVG (Apache 2.0)</string>
+    <string name="speedpic_third_party_licenses_detail">Open-source components used in SpeedPic:\n\n• Open-source gallery core components (GNU GPL v3.0)\n• AndroidX &amp; Media3 ExoPlayer (Apache 2.0)\n• Glide &amp; Picasso (BSD / Apache 2.0)\n• Android Image Cropper (Apache 2.0)\n• Subsampling Scale Image View (Apache 2.0)\n• Android GIF / WebP / APNG / AVIF / JXL Decoders (MIT / Apache 2.0 / BSD)\n• AndroidSVG (Apache 2.0)</string>
 </resources>

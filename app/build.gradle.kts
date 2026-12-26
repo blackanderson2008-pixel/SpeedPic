@@ -199,6 +199,32 @@ abstract class DisableFossifyForkWarningsVisitorFactory :
                         }
                     }
                 }
+
+                // Unlock local customization (custom fonts & themes) and hide cross-app Fossify section
+                if (targetClass == "org.fossify.commons.extensions.ContextKt" && name == "hasThankYouUnlock") {
+                    return object : MethodVisitor(Opcodes.ASM9) {
+                        override fun visitCode() {
+                            mv.visitCode()
+                            mv.visitInsn(Opcodes.ICONST_1)
+                            mv.visitInsn(Opcodes.IRETURN)
+                            mv.visitMaxs(1, 0)
+                            mv.visitEnd()
+                        }
+                    }
+                }
+
+                if (targetClass == "org.fossify.commons.extensions.ContextKt" && name == "canAccessGlobalConfig") {
+                    return object : MethodVisitor(Opcodes.ASM9) {
+                        override fun visitCode() {
+                            mv.visitCode()
+                            mv.visitInsn(Opcodes.ICONST_0)
+                            mv.visitInsn(Opcodes.IRETURN)
+                            mv.visitMaxs(1, 0)
+                            mv.visitEnd()
+                        }
+                    }
+                }
+
                 return mv
             }
         }
@@ -207,7 +233,8 @@ abstract class DisableFossifyForkWarningsVisitorFactory :
     override fun isInstrumentable(classData: ClassData): Boolean {
         return classData.className == "org.fossify.commons.extensions.ActivityKt" ||
             classData.className == "org.fossify.commons.compose.extensions.ActivityExtensionsKt" ||
-            classData.className == "org.fossify.commons.extensions.SupportPromptKt"
+            classData.className == "org.fossify.commons.extensions.SupportPromptKt" ||
+            classData.className == "org.fossify.commons.extensions.ContextKt"
     }
 }
 
